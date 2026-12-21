@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "mongoose": "^6.10.0",
+    "mongoose": "^9.13.6",
     "CacheHive": "file:testcode"
   }
 }
